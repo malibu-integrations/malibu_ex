@@ -1,5 +1,3 @@
-ExUnit.start()
-
 defmodule MalibuAITest do
   use ExUnit.Case
 
